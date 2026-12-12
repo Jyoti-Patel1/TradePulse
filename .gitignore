@@ -1,0 +1,18 @@
+# Dependencies & Python cache
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables & secrets
+.env
+backend/.env
+aiServices/.env
+dashboard/.env
+frontend/.env
+
+# Build & OS files
+build/
+dist/
+.DS_Store
